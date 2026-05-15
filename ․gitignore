@@ -1,0 +1,11 @@
+/uploads/*
+!/uploads/.htaccess
+
+# local / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# logs
+*.log
